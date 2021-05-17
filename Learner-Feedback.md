@@ -76,6 +76,8 @@ The learner feedback after each lesson was collected online through Qualtrics. W
 
 ## R Part 2
 
+**No learners completed the feedback survey**
+
 ### Positive
 
 ### Negative
